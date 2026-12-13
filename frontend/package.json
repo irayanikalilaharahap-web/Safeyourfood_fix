@@ -1,0 +1,22 @@
+{
+  "name": "safeyourfood-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
